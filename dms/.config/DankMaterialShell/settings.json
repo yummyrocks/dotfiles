@@ -119,7 +119,7 @@
       "w": 3,
       "h": 1,
       "col": 2,
-      "row": 6,
+      "row": 4,
       "small": false
     },
     {
@@ -164,7 +164,7 @@
       "h": 1,
       "instanceId": "mv38x3ywchi63xo145kawcs32f3sx",
       "col": 2,
-      "row": 5,
+      "row": 3,
       "small": false
     },
     {
@@ -266,6 +266,10 @@
     },
     {
       "id": "wellbeing",
+      "enabled": true
+    },
+    {
+      "id": "profiles",
       "enabled": false
     }
   ],
@@ -698,7 +702,7 @@
   "frameBarSize": 35,
   "frameLauncherArcExtender": true,
   "frameBarInsetPadding": 6,
-  "configVersion": 46,
+  "configVersion": 49,
   "blurBorderEnabled": true,
   "dockConfigs": [
     {
@@ -802,11 +806,28 @@
       "row": 2
     },
     {
-      "id": "cpu",
+      "id": "sysmon",
       "w": 2,
       "h": 1,
       "col": 0,
-      "row": 0
+      "row": 0,
+      "instanceId": "cpu-3",
+      "config": {
+        "layout": "tiles",
+        "style": "icon",
+        "graphInterval": 300,
+        "metrics": [
+          {
+            "device": "cpu",
+            "vals": [
+              "usage",
+              "temp"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ]
+      }
     },
     {
       "id": "weather",
@@ -816,20 +837,34 @@
       "row": 0
     },
     {
-      "id": "memory",
+      "id": "sysmon",
       "w": 1,
       "h": 1,
       "col": 2,
-      "row": 0
+      "row": 0,
+      "instanceId": "memory-5",
+      "config": {
+        "layout": "tiles",
+        "style": "icon",
+        "graphInterval": 300,
+        "metrics": [
+          {
+            "device": "memory",
+            "vals": [
+              "used"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ],
+        "tone": "secondary"
+      }
     }
   ],
   "dashOptions": {
-    "memory": {
-      "tone": "secondary"
-    },
     "clock": {
       "date": true,
-      "weight": 600,
+      "weight": 800,
       "tone": "tertiary"
     },
     "weather": {
@@ -896,6 +931,13 @@
     },
     "overview": {
       "panelColumns": 5
+    },
+    "calendar": {
+      "weekends": true
+    },
+    "wellbeing": {
+      "panelColumns": 4,
+      "panelRows": 6
     }
   },
   "displayFontFamily": "GRIFTER",
@@ -1174,5 +1216,6 @@
       "id": "metno",
       "enabled": true
     }
-  ]
+  ],
+  "configProfilePickerView": "carousel"
 }
