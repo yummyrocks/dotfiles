@@ -68,6 +68,8 @@ volume = 0.6
 volume_scroll_step = 0.05
 ytdlp_output_dir = ""
 autoplay_radio = true
+romanize_lyrics = true
+prefer_word_synced_lyrics = true
 
 [active_source]
 Server = "3c014de5-fa31-4784-9f24-7bf3e5b63524"
@@ -89,17 +91,17 @@ name = "Poimandres"
 
 [custom_themes.custom-poimandres.vars]
 accent = "#5de4c7"
-accent-alt = "#5de4c7"
+accent-alt = "#89ddff"
 accent-deep = "#14afec"
-accent-soft = "#add7ff"
+accent-soft = "#fffac2"
 bg = "#1b1e28"
 danger = "#f087bd"
 highlight = "#fffac2"
 highlight-dark = "#fffac2"
 progress = "#89ddff"
-raised = "#303340"
+raised = "#1f2232"
 surface = "#506477"
-text = "#ffffff"
+text = "#e1fffd"
 text-muted = "#add7ff"
 
 [equalizer]
@@ -189,7 +191,7 @@ xattrs = false
 
 [replay_gain]
 fallback_gain_db = 0.0
-mode = "Auto"
+mode = "Track"
 normalize_loudness = true
-preamp_db = 0.0
+preamp_db = 2.0
 prevent_clipping = true
