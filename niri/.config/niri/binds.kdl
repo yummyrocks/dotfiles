@@ -3,7 +3,7 @@ binds {
     // APP SHORTCUTS
     Mod+T { spawn-sh "kitty -e btop"; }
     Mod+Shift+I { spawn-sh "kitty -e pacsea"; }
-    Mod+E { spawn "dolphin"; }
+    Mod+E { spawn "strata"; }
     Mod+B { spawn "helium-browser"; }
     Mod+Return { spawn-sh "kitty"; }
     Mod+M { spawn "kopuz-nightly"; }

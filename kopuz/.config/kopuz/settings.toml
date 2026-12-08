@@ -6,19 +6,19 @@ auto_check_updates = true
 auto_fetch_covers = true
 back_behavior = "AlwaysPrev"
 channel_mode = "Stereo"
-cover_art_background = true
-cover_art_blur = 30
-cover_art_darkening = 75
+cover_art_background = false
+cover_art_blur = 80
+cover_art_darkening = 60
 cover_fetch_strategy = "MusicBrainzFirst"
-crossfade_seconds = 0
+crossfade_seconds = 2
 custom_background_path = ""
-custom_font_path = "/usr/share/fonts/Groteskly Yours  Okta Neue Medium.otf"
+custom_font_path = "/usr/share/fonts/OTF/Allo-Regular.otf"
 device_change_behavior = "Resume"
 discord_presence = true
 discord_presence_paused = true
 discord_presence_source = true
 enable_musixmatch_lyrics = true
-fullscreen_use_player_bar = false
+fullscreen_use_player_bar = true
 hero_height = 379
 language = "en"
 lastfm_api_key = ""
@@ -31,7 +31,7 @@ listen_now_style = "Cards"
 live_theme_path = ""
 local_sources = []
 lyrics_depth_blur = true
-lyrics_depth_blur_strength = 60
+lyrics_depth_blur_strength = 100
 lyrics_offset_auto = true
 lyrics_offset_ms = 0
 minimize_to_tray = false
@@ -67,6 +67,9 @@ ui_style = "Normal"
 volume = 0.6
 volume_scroll_step = 0.05
 ytdlp_output_dir = ""
+autoplay_radio = true
+romanize_lyrics = true
+prefer_word_synced_lyrics = true
 
 [active_source]
 Server = "3c014de5-fa31-4784-9f24-7bf3e5b63524"
@@ -88,17 +91,17 @@ name = "Poimandres"
 
 [custom_themes.custom-poimandres.vars]
 accent = "#5de4c7"
-accent-alt = "#5de4c7"
+accent-alt = "#89ddff"
 accent-deep = "#14afec"
-accent-soft = "#add7ff"
+accent-soft = "#fffac2"
 bg = "#1b1e28"
 danger = "#f087bd"
 highlight = "#fffac2"
 highlight-dark = "#fffac2"
 progress = "#89ddff"
-raised = "#303340"
+raised = "#1f2232"
 surface = "#506477"
-text = "#ffffff"
+text = "#e1fffd"
 text-muted = "#add7ff"
 
 [equalizer]
@@ -114,7 +117,7 @@ bands = [
     0.0,
     0.0,
 ]
-enabled = false
+enabled = true
 preamp_db = 0.0
 preset = "Flat"
 
@@ -185,3 +188,10 @@ write_info_json = false
 write_subs = false
 write_thumbnail = false
 xattrs = false
+
+[replay_gain]
+fallback_gain_db = 0.0
+mode = "Track"
+normalize_loudness = true
+preamp_db = 2.0
+prevent_clipping = true
