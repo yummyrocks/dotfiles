@@ -38,7 +38,7 @@ window-rule{
     // match app-id="zen" 
     match title="Little Zen"
     default-column-width { proportion 0.8; }
-    default-window-height { proportion 0.7; }
+    default-window-height { proportion 0.9; }
     open-floating true
 }
 
@@ -71,10 +71,10 @@ window-rule {
     match app-id="org.kde.dolphin"
     match app-id="io.github.lgse.Strata"
     match app-id="dev.duxlabs.files"
-    // default-window-height { proportion 0.8; }
-    // default-column-width { proportion 0.7; }
-    default-column-width { fixed 1572; }
-    default-window-height { fixed 857; }
+    default-window-height { proportion 0.8; }
+    default-column-width { proportion 0.7; }
+    // default-column-width { fixed 1572; }
+    // default-window-height { fixed 857; }
     // default-floating-position x=32 y=32 relative-to="right"
     open-floating true
 }
