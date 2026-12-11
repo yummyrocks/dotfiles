@@ -702,7 +702,7 @@
   "frameBarSize": 35,
   "frameLauncherArcExtender": true,
   "frameBarInsetPadding": 6,
-  "configVersion": 49,
+  "configVersion": 50,
   "blurBorderEnabled": true,
   "dockConfigs": [
     {
