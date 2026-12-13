@@ -49,7 +49,7 @@
       }
     }
   },
-  "matugenScheme": "scheme-vibrant",
+  "matugenScheme": "scheme-tonal-spot",
   "popupTransparency": 0.96,
   "floatingWindowSyncGlobal": false,
   "floatingWindowTransparency": 0.85,
@@ -278,7 +278,7 @@
   "iconThemePerMode": true,
   "cursorSettings": {
     "theme": "System Default",
-    "size": 24,
+    "size": 32,
     "niri": {
       "hideWhenTyping": false,
       "hideAfterInactiveMs": 0
@@ -293,9 +293,9 @@
     }
   },
   "fontFamily": "Google Sans Flex",
-  "monoFontFamily": "CaskaydiaCove Nerd Font Mono",
+  "monoFontFamily": "IoskeleyMono Nerd Font Mono",
   "textRenderType": 1,
-  "textRenderQuality": 4,
+  "textRenderQuality": 2,
   "notepadFontSize": 13,
   "notificationSummaryFontSize": 10,
   "notificationBodyFontSize": 12,
@@ -640,25 +640,35 @@
   ],
   "desktopWidgetInstances": [
     {
-      "id": "dw_1788328551603_jrbbnaoii",
-      "widgetType": "pureLyrics",
-      "name": "Pure Lyrics",
+      "id": "dw_1796744025212_tn8kku8a8",
+      "widgetType": "pureLyricsPlus",
+      "name": "Pure Lyrics+",
       "enabled": true,
       "config": {
         "displayPreferences": [
           "all"
         ],
-        "clickThrough": false,
+        "textAlign": "right",
+        "oneLine": false,
+        "romanize": "below",
+        "textScale": 153,
+        "showPlayer": false,
+        "backgroundOpacity": 0,
+        "smoothSweep": true,
+        "showHeader": true,
+        "showAttribution": false,
         "borderOpacity": 0,
-        "musixmatchToken": "2609021d5193e7c6d0bbb1c214278448b259b26f36f8694e8c1873",
-        "preferredPlayer": "auto",
-        "filterDuplicates": false,
-        "textAlign": "right"
-      },
-      "group": "dwg_1789104601766_e4zjnkq2t"
+        "lowPower": true,
+        "activeWeight": 893,
+        "distanceFade": 46,
+        "lineSpacing": 15,
+        "restScale": 68,
+        "followNewPlayer": true,
+        "singerName": "off"
+      }
     },
     {
-      "id": "dw_1794402967793_47mb7nn8e",
+      "id": "dw_1796745010120_2c6lpii6t",
       "widgetType": "persona5Calendar",
       "name": "Persona 5 Calendar",
       "enabled": true,
@@ -666,13 +676,12 @@
         "displayPreferences": [
           "all"
         ],
-        "widgetOpacity": 100,
-        "themeVersion": "dynamic",
         "todMode": "game",
-        "animateWeather": true,
         "showWeather": true,
-        "animInterval": 457,
-        "clickAction": "refresh"
+        "animateWeather": true,
+        "animInterval": 332,
+        "widgetOpacity": 100,
+        "themeVersion": "vanilla"
       }
     }
   ],
@@ -702,7 +711,7 @@
   "frameBarSize": 35,
   "frameLauncherArcExtender": true,
   "frameBarInsetPadding": 6,
-  "configVersion": 49,
+  "configVersion": 50,
   "blurBorderEnabled": true,
   "dockConfigs": [
     {
@@ -785,13 +794,6 @@
   ],
   "dashCards": [
     {
-      "id": "clock",
-      "w": 1,
-      "h": 2,
-      "col": 3,
-      "row": 0
-    },
-    {
       "id": "calendar",
       "w": 3,
       "h": 4,
@@ -807,7 +809,7 @@
     },
     {
       "id": "sysmon",
-      "w": 2,
+      "w": 3,
       "h": 1,
       "col": 0,
       "row": 0,
@@ -820,13 +822,24 @@
           {
             "device": "cpu",
             "vals": [
-              "usage",
-              "temp"
+              "temp",
+              "usage"
             ],
             "graph": true,
             "on": true
+          },
+          {
+            "device": "gpu:0000:08:00.0",
+            "vals": [
+              "temp",
+              "usage"
+            ],
+            "graph": false,
+            "on": true
           }
-        ]
+        ],
+        "tone": "secondary",
+        "listStyle": "tiles"
       }
     },
     {
@@ -837,28 +850,11 @@
       "row": 0
     },
     {
-      "id": "sysmon",
+      "id": "clock",
       "w": 1,
-      "h": 1,
-      "col": 2,
-      "row": 0,
-      "instanceId": "memory-5",
-      "config": {
-        "layout": "tiles",
-        "style": "icon",
-        "graphInterval": 300,
-        "metrics": [
-          {
-            "device": "memory",
-            "vals": [
-              "used"
-            ],
-            "graph": true,
-            "on": true
-          }
-        ],
-        "tone": "secondary"
-      }
+      "h": 2,
+      "col": 3,
+      "row": 0
     }
   ],
   "dashOptions": {
@@ -1206,7 +1202,7 @@
   },
   "blurredWallpaperLayer": false,
   "matugenSpec": "dms",
-  "matugenSourceMode": "colorful",
+  "matugenSourceMode": "dominant",
   "weatherProviders": [
     {
       "id": "openmeteo",
@@ -1217,5 +1213,6 @@
       "enabled": true
     }
   ],
-  "configProfilePickerView": "carousel"
+  "configProfilePickerView": "carousel",
+  "reduceMotion": false
 }
