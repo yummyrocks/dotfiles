@@ -1,4 +1,4 @@
-w # vesktop/.config/vesktop/Crashpad/*
+# vesktop/.config/vesktop/Crashpad/*
 # vesktop/.config/vesktop/sessionData/*
 # vesktop/.config/vesktop/SingletonCookie
 # vesktop/.config/vesktop/SingletionLock
@@ -9,4 +9,4 @@ dms/.config/DankMaterialShell/zen.css
 dms/.config/DankMaterialShell/themes
 dms/.config/DankMaterialShell/plugins
 /dms/.config/DankMaterialShell/firefox.css
-/niri/.config/niri/dms/colors.kdl
+/niri/.config/niri/dms
