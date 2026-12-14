@@ -1,5 +1,5 @@
 # My personal linux config
-dotfiles for my [niri](https://github.com/niri-wm/niri) wm with [DankMaterialShell](https://danklinux.com/) "rice", mostly used to sync configs between my laptop and pc. global.kdl are configs that apply for both pc and laptop, config.kdl are system specific configs.
+dotfiles for my [niri](https://github.com/niri-wm/niri) wm with [DuxShell](https://duxlabs.dev/) "rice", mostly used to sync configs between my laptop and pc. global.kdl are configs that apply for both pc and laptop, config.kdl are system specific configs.
 Rice / Theme is based off the [poimandres](https://github.com/drcmda/poimandres-theme) theme
 ## Wallpapers
 all wallpapers in this repo are from artists on twitter, you can find their twitter by looking at the file name of the image, 
@@ -8,7 +8,7 @@ all wallpapers in this repo are from artists on twitter, you can find their twit
 dotfiles are organized to work with **GNU Stow**, to apply configs run this command 
 ```bash
 cd ~
-stow vesktop niri kitty zsh ohmyzsh noctalia fastfetch
+stow vesktop niri kitty zsh ohmyzsh dms strata t3-code fastfetch
 ```
 ## Other Repos used
 - [omarchy pmndrs](https://github.com/leweyse/omarchy-pmndrs-theme/)
@@ -16,9 +16,9 @@ stow vesktop niri kitty zsh ohmyzsh noctalia fastfetch
 - [lucidglyph](https://github.com/maximilionus/lucidglyph)
 
 ## Fonts, Icons, and Cursor used
-- Roboto Mono
-- Poppins
-- Distortion dos Analogue
+- Default DMS Font
+- Ioskeley Mono
+- GRIFTER
 - Posy Cursors
 - YAMIS (yet another monochrome icon set)
 
